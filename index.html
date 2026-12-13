@@ -1,0 +1,281 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>VERDIGRIS cocktail bar, Colombo · Compass Digital concept</title>
+<meta name="description" content="VERDIGRIS is a fictional Colombo basement cocktail bar, a Compass Digital portfolio concept. Fly through its menu, watch the pour and request a guest list spot.">
+<link rel="canonical" href="https://compass-bar.vercel.app/">
+<meta name="theme-color" content="#06201F">
+<meta property="og:type" content="website">
+<meta property="og:title" content="VERDIGRIS cocktail bar, Colombo · Compass Digital concept">
+<meta property="og:description" content="A fictional basement cocktail bar in Colombo, built by Compass Digital as a 3D scroll story: menu words in the dark, a slow pour and a guest list ticket.">
+<meta property="og:url" content="https://compass-bar.vercel.app/">
+<meta property="og:image" content="https://compass-bar.vercel.app/assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/limelight-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/outfit-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preconnect" href="https://images.unsplash.com" crossorigin>
+<link rel="stylesheet" href="style.css?v=1">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "VERDIGRIS",
+      "url": "https://compass-bar.vercel.app/",
+      "description": "VERDIGRIS is a fictional cocktail bar, a Compass Digital portfolio concept. It is not a real venue."
+    },
+    {
+      "@type": "Organization",
+      "name": "Compass Digital",
+      "description": "Web studio in Colombo, Sri Lanka, that designed and built the VERDIGRIS concept page."
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="overlay">
+  <svg class="menu-ring" viewBox="0 0 64 64" aria-hidden="true">
+    <circle class="ring-bg" cx="32" cy="32" r="29"></circle>
+    <circle class="ring-fg" id="ringFg" cx="32" cy="32" r="29"></circle>
+  </svg>
+  <span class="menu-label" id="menuLabel">Menu</span>
+</button>
+
+<nav class="overlay" id="overlay" aria-label="Chapters" hidden>
+  <div class="overlay-inner">
+    <p class="overlay-kicker">VERDIGRIS · chapters</p>
+    <ol class="overlay-list">
+      <li><a href="#door"><span class="ol-num">01</span><span class="ol-word">The door</span></a></li>
+      <li><a href="#backbar"><span class="ol-num">02</span><span class="ol-word">The back bar</span></a></li>
+      <li><a href="#pour"><span class="ol-num">03</span><span class="ol-word">The pour</span></a></li>
+      <li><a href="#list"><span class="ol-num">04</span><span class="ol-word">The list</span></a></li>
+      <li><a href="#nights"><span class="ol-num">05</span><span class="ol-word">Nights</span></a></li>
+      <li><a href="#guestlist"><span class="ol-num">06</span><span class="ol-word">Guest list</span></a></li>
+      <li><a href="#find"><span class="ol-num">07</span><span class="ol-word">Find us</span></a></li>
+    </ol>
+    <p class="overlay-foot">Adults only · A Compass Digital concept · <a href="mailto:info@compassdigital.space" data-config="email">info@compassdigital.space</a></p>
+  </div>
+</nav>
+
+<div class="stage" id="stage" aria-hidden="true">
+  <canvas id="scene"></canvas>
+  <div class="stage-shade" id="stageShade"></div>
+</div>
+
+<main id="main">
+  <section class="ch ch-door" id="door" aria-labelledby="door-title">
+    <div class="ch-poster" aria-hidden="true"></div>
+    <div class="ch-inner door-inner">
+      <p class="eyebrow">Basement cocktail bar · Colombo · Compass Digital concept</p>
+      <h1 id="door-title"><span class="wordmark">VERDIGRIS</span><span class="h1-sub">A cocktail bar below Colombo, lit in copper</span></h1>
+      <p class="lede">Twelve steps down from the street, the room goes teal and quiet. Scroll to walk in, past the words on the menu, to the bar and the pour.</p>
+      <div class="actions">
+        <a class="btn btn-copper" href="#guestlist">Get on the guest list</a>
+        <a class="btn-quiet" href="#list">Read the list</a>
+      </div>
+      <p class="scroll-cue" aria-hidden="true"><span>Scroll to walk down</span><span class="cue-line"></span></p>
+    </div>
+  </section>
+
+  <section class="ch ch-backbar" id="backbar" aria-labelledby="backbar-title">
+    <div class="ch-inner side-left">
+      <p class="ch-num">02</p>
+      <h2 id="backbar-title">The back bar, lit from below</h2>
+      <p>Bottles stand three shelves deep under warm light, and the bar top runs the length of the room. Two dozen seats, a few low tables, and one bartender for every eight guests.</p>
+      <p class="note">Room size and seat counts are concept details for this sample page.</p>
+    </div>
+    <figure class="ch-photo">
+      <img class="media3d" src="https://images.unsplash.com/photo-1758247706694-7830caadea8d?w=1600&amp;h=1000&amp;q=70&amp;auto=format&amp;fit=crop" srcset="https://images.unsplash.com/photo-1758247706694-7830caadea8d?w=800&amp;h=500&amp;q=70&amp;auto=format&amp;fit=crop 800w, https://images.unsplash.com/photo-1758247706694-7830caadea8d?w=1600&amp;h=1000&amp;q=70&amp;auto=format&amp;fit=crop 1600w" sizes="(min-width: 900px) 60vw, 100vw" alt="A dim bar with bottles lit on shelves behind a long wooden counter" width="1600" height="1000" loading="lazy" decoding="async">
+      <figcaption>Stock photo by Kenneth Running, Unsplash. Not the real VERDIGRIS room.</figcaption>
+    </figure>
+  </section>
+
+  <section class="ch ch-pour" id="pour" aria-labelledby="pour-title">
+    <div class="ch-inner side-right pour-copy">
+      <p class="ch-num">03</p>
+      <h2 id="pour-title">The pour, one glass at a time</h2>
+      <ol class="pour-steps">
+        <li><span>Stir</span> over one large cube until the glass frosts</li>
+        <li><span>Strain</span> slowly, so the drink stays clear</li>
+        <li><span>Express</span> an orange peel over the top</li>
+      </ol>
+      <p class="hint3d">Drag the glass to turn it. Keep scrolling to fill it.</p>
+      <p class="pour-meter" aria-hidden="true"><span id="pourPct">0</span>% poured</p>
+    </div>
+    <figure class="ch-photo pour-photo">
+      <img class="media3d" src="https://images.unsplash.com/photo-1470337458703-46ad1756a187?w=1600&amp;h=1000&amp;q=70&amp;auto=format&amp;fit=crop" srcset="https://images.unsplash.com/photo-1470337458703-46ad1756a187?w=800&amp;h=500&amp;q=70&amp;auto=format&amp;fit=crop 800w, https://images.unsplash.com/photo-1470337458703-46ad1756a187?w=1600&amp;h=1000&amp;q=70&amp;auto=format&amp;fit=crop 1600w" sizes="(min-width: 900px) 50vw, 100vw" alt="Amber cocktail poured through a strainer into a glass with ice" width="1600" height="1000" loading="lazy" decoding="async">
+      <figcaption>Stock photo by Adam Jaime, Unsplash.</figcaption>
+    </figure>
+  </section>
+
+  <section class="ch ch-list" id="list" aria-labelledby="list-title">
+    <div class="ch-inner list-head">
+      <p class="ch-num">04</p>
+      <h2 id="list-title">The list, read in the dark</h2>
+      <p>Six drinks, changed with the season. Fly through them, or read them here.</p>
+      <p class="sample-note">Concept menu: drink names and descriptions are illustrative sample data, with no prices.</p>
+    </div>
+    <ol class="drinks" data-sample>
+      <li><h3>Patina</h3><p>Gin, green tea, lime leaf, a little salt</p></li>
+      <li><h3>Copper Line</h3><p>Aged rum, palm jaggery, bitters, orange peel</p></li>
+      <li><h3>Low Tide</h3><p>Arrack, coconut water, lemongrass, soda</p></li>
+      <li><h3>Twelve Steps</h3><p>Rye, sweet vermouth, cinnamon, one cherry</p></li>
+      <li><h3>Monsoon Sour</h3><p>Whisky, tamarind, egg white, nutmeg</p></li>
+      <li><h3>Last Lamp</h3><p>Mezcal, ginger, honey, smoked salt rim</p></li>
+    </ol>
+    <p class="zero-note">Every drink can be made without alcohol. Ask at the bar.</p>
+  </section>
+
+  <section class="ch ch-nights" id="nights" aria-labelledby="nights-title">
+    <div class="ch-inner nights-head">
+      <p class="ch-num">05</p>
+      <h2 id="nights-title">Nights at the bar</h2>
+      <p>Late nights, small groups, the sound kept low enough to talk.</p>
+    </div>
+    <div class="nights-grid">
+      <figure class="night">
+        <img class="media3d" src="https://images.unsplash.com/photo-1779635593390-8b478382885f?w=800&amp;h=1100&amp;q=70&amp;auto=format&amp;fit=crop" alt="A bartender straining a cocktail into a coupe glass" width="800" height="1100" loading="lazy" decoding="async">
+        <figcaption>The strain. Photo by Blake Wisz</figcaption>
+      </figure>
+      <figure class="night">
+        <img class="media3d" src="https://images.unsplash.com/photo-1778008543177-2dcca3697693?w=800&amp;h=1100&amp;q=70&amp;auto=format&amp;fit=crop" alt="A bartender behind an old fashioned in a cut crystal glass" width="800" height="1100" loading="lazy" decoding="async">
+        <figcaption>The old fashioned. Photo by Milan Trninic</figcaption>
+      </figure>
+      <figure class="night">
+        <img class="media3d" src="https://images.unsplash.com/photo-1568644396922-5c3bfae12521?w=800&amp;h=1100&amp;q=70&amp;auto=format&amp;fit=crop" alt="Three friends raising glasses together at a bar counter" width="800" height="1100" loading="lazy" decoding="async">
+        <figcaption>The toast. Photo by Drew Beamer</figcaption>
+      </figure>
+      <figure class="night">
+        <img class="media3d" src="https://images.unsplash.com/photo-1739295194982-48c86939c1d8?w=800&amp;h=1100&amp;q=70&amp;auto=format&amp;fit=crop" alt="Guests sitting at a bar under brick arches in warm light" width="800" height="1100" loading="lazy" decoding="async">
+        <figcaption>The arches. Photo by Meg von Haartman</figcaption>
+      </figure>
+    </div>
+    <p class="night-cap" id="nightCap" aria-hidden="true"></p>
+    <p class="note nights-note">Stock photos from Unsplash. They are not VERDIGRIS's staff, guests or room.</p>
+  </section>
+
+  <section class="ch ch-guest" id="guestlist" aria-labelledby="guest-title">
+    <div class="guest-head">
+      <p class="ch-num">06</p>
+      <h2 id="guest-title">Put your name on the guest list</h2>
+      <p>Fill in your ticket. When it looks right, tear it off and send it on WhatsApp or by email. Nothing is booked or paid until you hear back.</p>
+    </div>
+    <div class="guest-wrap">
+      <form class="guest-form" id="guestForm" novalidate>
+        <div class="field">
+          <label for="gName">Name on the list</label>
+          <input id="gName" name="name" type="text" autocomplete="name" required maxlength="40" placeholder="Your name">
+          <p class="err" id="gNameErr" hidden>Add the name we should look for at the door</p>
+        </div>
+        <div class="field-row">
+          <div class="field">
+            <label for="gNight">Night</label>
+            <input id="gNight" name="night" type="date" required>
+            <p class="err" id="gNightErr" hidden>Pick a night from today on</p>
+          </div>
+          <div class="field">
+            <label for="gTime">Arriving around</label>
+            <select id="gTime" name="time">
+              <option>7:00 PM</option>
+              <option>8:00 PM</option>
+              <option selected>9:00 PM</option>
+              <option>10:00 PM</option>
+              <option>11:00 PM</option>
+            </select>
+          </div>
+        </div>
+        <div class="field">
+          <span class="label" id="gPartyLabel">Party size</span>
+          <div class="stepper" role="group" aria-labelledby="gPartyLabel">
+            <button type="button" class="step" id="partyMinus" aria-label="One fewer guest">−</button>
+            <output id="gParty" name="party" aria-live="polite">2</output>
+            <button type="button" class="step" id="partyPlus" aria-label="One more guest">+</button>
+          </div>
+        </div>
+        <fieldset class="field seats">
+          <legend>Where you'd like to sit</legend>
+          <div class="seg">
+            <input type="radio" id="seatBar" name="seats" value="Bar seats" checked>
+            <label for="seatBar">At the bar</label>
+            <input type="radio" id="seatTable" name="seats" value="A table">
+            <label for="seatTable">A table</label>
+          </div>
+        </fieldset>
+        <div class="field">
+          <label for="gNote">Anything we should know <span class="opt">(optional)</span></label>
+          <input id="gNote" name="note" type="text" maxlength="80" placeholder="A birthday, an early start…">
+        </div>
+        <p class="adult-line">The guest list is for adults only.</p>
+        <button class="btn btn-copper tear-btn" type="submit">Tear off my ticket</button>
+      </form>
+
+      <div class="ticket" id="ticket" aria-live="polite">
+        <div class="ticket-main" id="ticketMain">
+          <p class="t-top"><span>VERDIGRIS</span><span>Guest list</span></p>
+          <p class="t-admit">Admit</p>
+          <p class="t-name" id="tName">Your name</p>
+          <dl class="t-grid">
+            <div><dt>Night</dt><dd id="tNight">Pick a night</dd></div>
+            <div><dt>Arriving</dt><dd id="tTime">9:00 PM</dd></div>
+            <div><dt>Party</dt><dd id="tParty">2 guests</dd></div>
+            <div><dt>Seats</dt><dd id="tSeats">At the bar</dd></div>
+          </dl>
+          <p class="t-note" id="tNote"></p>
+        </div>
+        <div class="ticket-stub">
+          <p class="t-no">No. <span id="tNo">0000</span></p>
+          <p class="t-req">Request only</p>
+        </div>
+      </div>
+
+      <div class="sent" id="sent" hidden>
+        <p class="sent-title" tabindex="-1" id="sentTitle">Your ticket is ready to send</p>
+        <p>Choose how to send it. It goes to Compass Digital, who built this concept page, and they will reply to you. Nothing is confirmed until they do.</p>
+        <div class="sent-actions">
+          <a class="btn btn-copper" id="sendWa" href="https://wa.me/94763651998" target="_blank" rel="noopener">Send on WhatsApp</a>
+          <a class="btn btn-line" id="sendMail" href="mailto:info@compassdigital.space">Send by email</a>
+        </div>
+        <button class="btn-quiet" type="button" id="editTicket">Change the details</button>
+      </div>
+    </div>
+    <p class="note guest-note">VERDIGRIS serves adults only. Please drink responsibly and get home safely.</p>
+  </section>
+
+  <section class="ch ch-find" id="find" aria-labelledby="find-title">
+    <div class="find-inner">
+      <p class="ch-num">07</p>
+      <h2 id="find-title">Find the door, or ask us first</h2>
+      <p>VERDIGRIS is a concept. The details below reach Compass Digital in Colombo, the studio that made this page.</p>
+      <ul class="contacts">
+        <li><span>WhatsApp</span><a href="https://wa.me/94763651998" data-config="whatsapp" target="_blank" rel="noopener">+94 76 365 1998</a></li>
+        <li><span>Phone</span><a href="tel:+94763651998" data-config="phone">+94 76 365 1998</a></li>
+        <li><span>Email</span><a href="mailto:info@compassdigital.space" data-config="email">info@compassdigital.space</a></li>
+        <li><span>Studio</span><span data-config="address">Colombo, Sri Lanka</span></li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <p class="foot-mark">VERDIGRIS</p>
+  <p>VERDIGRIS is a fictional cocktail bar, a Compass Digital portfolio concept. It is not a real venue, and the menu is sample data.</p>
+  <p>Photos from Unsplash, credited on the page and in the repository's CREDITS.md. Adults only.</p>
+  <p>Designed and built by Compass Digital, Colombo.</p>
+</footer>
+
+<noscript><style>.stage{display:none}</style></noscript>
+<script src="assets/vendor/gsap.min.js" defer></script>
+<script src="assets/vendor/ScrollTrigger.min.js" defer></script>
+<script type="importmap">{"imports":{"three":"./assets/vendor/three.module.min.js"}}</script>
+<script type="module" src="script.js?v=1"></script>
+</body>
+</html>

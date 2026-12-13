@@ -1,0 +1,10 @@
+{
+  "name": "compass-bar",
+  "version": "1.0.0",
+  "private": true,
+  "description": "VERDIGRIS, a fictional cocktail bar: a Compass Digital concept landing page.",
+  "type": "module",
+  "scripts": {
+    "test": "node --test"
+  }
+}
